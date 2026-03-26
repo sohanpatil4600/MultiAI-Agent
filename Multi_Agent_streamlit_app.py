@@ -192,8 +192,7 @@ with tab1:
 
             model = st.selectbox("Select AI Model:", [
                 "llama-3.3-70b-versatile",
-                "llama-3.1-8b-instant",
-                "mixtral-8x7b-32768"
+                "llama-3.1-8b-instant"
             ], help="Choose the brain for your agent. Llama 3 70B is best for complex tasks.")
         with c2:
             st.write("") # Spacer
